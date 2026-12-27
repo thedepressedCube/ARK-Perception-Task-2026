@@ -1,0 +1,14 @@
+test_approach (__main__.Verification.test_approach) ... ok
+test_flat (__main__.Verification.test_flat) ... ok
+test_translation (__main__.Verification.test_translation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.099s
+
+OK
+
+accepted and fallbacks [633. 618.] [1 2]
+fit length, errors, median, mean, time, gap [[5, 100, 5.76, 8.86, 8.145, 8.92], [7, 100, 4.46, 7.74, 8.144, 6.08], [9, 100, 4.83, 8.22, 8.18, 7.3], [12, 100, 4.33, 8.6, 8.26, 6.13], [16, 100, 4.95, 9.51, 8.345, 1.55]]
+flow 239 (848, 392)
+approach 69 (848, 392)
+Feature correspondences 12
