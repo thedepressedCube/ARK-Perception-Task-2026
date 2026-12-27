@@ -1,0 +1,18 @@
+test_detector_tensor (__main__.Verification.test_detector_tensor) ... ok
+test_no_detection (__main__.Verification.test_no_detection) ... ok
+test_recovery (__main__.Verification.test_recovery) ... ok
+test_segments (__main__.Verification.test_segments) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.231s
+
+OK
+
+Demo {'detect': 1, 'sample': 114, 'settling': 4, 'relock': 1}
+bright 1 immediate relocks [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+errors or blanks by third sample []
+false reads on first []
+bright 0 immediate relocks [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+errors or blanks by third sample []
+false reads on first []
+Verified 82 displacement trials and 120 simulated frames.
