@@ -39,14 +39,28 @@ For a notebook run, place its downloaded run folder at meter/run before running 
 
 Upload [Overleaf.zip](documentation/Overleaf.zip) as a new project. Use main.tex and pdfLaTeX. The PDF is a separately rendered reading copy. Verify the compiled layout in Overleaf. Rewrite the convolution explanation in your own words as specified in the brief. Add the generated report_insert folder beside main.tex and update the abstract and experiment description. Keep the floating-point checkpoint metrics separate from performance measured after conversion.
 
-Training curves, measured mAP, model size and INT8 weights remain outstanding. Once verified, copy the exported model into meter/models for the repository. Git ignores meter/run.
+## Training and INT8 results
+
+| Metric | FP32 | INT8 |
+|---|---:|---:|
+| mAP50 | 89.85% | 86.42% |
+| mAP50–95 | 68.19% | 63.58% |
+
+- Model size: 3.25 MB
+- Training images: 48
+- Validation images: 12
+- Verified integer operations with zero floating-point operations
+
+[INT8 model](meter/models/meter_int8.tflite)
+[Validation metrics](results/validation.json)
+[Training curves](results/training_curves.png)
 
 ## Device check
 
 Use a separate environment with meter/requirements-edge.txt and the exported model.
 
 ~~~sh
-python meter/reader.py meter/run/meter_int8.tflite --source 0 --frames 900
+python meter/reader.py meter/models/meter_int8.tflite --source 0 --frames 900
 ~~~
 
 Use --dark for a dark foreground. Measure exact reading accuracy, missing values, speed and recovery latency. The current reader assumes fixed, full-width digit cells. Check decimal points, signs, units and narrow boxes around 1. Sustained 30 FPS has not been verified on the Pi.
